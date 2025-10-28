@@ -1,0 +1,13 @@
+# 忽略 dataset 下所有内容
+dataset/*
+
+# 但保留所有子目录
+!dataset/**/
+
+# 可选：保留占位文件（用于让空目录被跟踪）
+!dataset/**/.gitkeep
+
+# 建议顺手忽略系统文件
+.DS_Store
+# 项目排除路径
+/dataset/
