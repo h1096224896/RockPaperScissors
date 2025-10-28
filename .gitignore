@@ -9,5 +9,3 @@ dataset/*
 
 # 建议顺手忽略系统文件
 .DS_Store
-# 项目排除路径
-/dataset/
